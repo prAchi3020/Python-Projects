@@ -8,8 +8,8 @@
 | 03 | Treasure Island | Conditional Statements, Nested If-Else |
 | 04 | Rock Paper Scissors | Random Module, `random.randint()`,  List Indexing, Conditional Statements |
 | 05 | Password Generator | For Loops, Lists, `random.choice()`, `random.shuffle()`, `append()`|
-| 07 | 
-| 08 | 
+| 07 | Hangman Game |	Random Module, Lists, Loops, Conditional Statements, Modules, String Operations
+| 08 | Caesar Cipher | Functions with Inputs, Positional Arguments, Keyword Arguments
 | 09 |
 | 10 | 
 | 11 | 
