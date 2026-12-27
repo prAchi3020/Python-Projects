@@ -13,7 +13,7 @@
 | 09 | Blind Auction | Dictionaries, Nested Lists and dictionaries|
 | 10 | Calculator |	Functions with Outputs, Multiple Return Values, Docstrings, Dictionaries
 | 11 | Blackjack Game |	Functions, Lists, For Loops, While Loops, Conditional Statements, Random Module, Return Statements, Game Logic
-| 12 |
+| 12 | Number Guessing Game | Namespaces, Scope, Global Variables, Global Constants |
 | 13 |
 | 14 |
 | 15 |
